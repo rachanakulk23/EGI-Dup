@@ -39,25 +39,24 @@ const metrics = [
 
 const services = [
   {
-    title: "Cultural Signal Cloud",
+    title: "Cultural Insights",
     description:
-      "Blend proprietary data with social, commerce, and identity streams to reveal hidden audience dynamics in real time.",
+      "Authentically connect with Gen-Z, Millenials, Gen Alpha, LGBTQ+ and Latinx demographics.",
     image:
-      "https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=1200&q=80",
+      "/solutions-cultural-insights.png",
   },
   {
-    title: "Narrative Intelligence Studio",
+    title: "Research & Strategy",
     description:
-      "Turn insight into storytelling systems with AI-assisted briefing, creative validation, and cultural guardianship.",
+      "Blend data-driven insights with traditional market research tactics for strategic market penetration in the U.S. and LATAM.",
     image:
-      "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=1200&q=80",
+      "/solution-research-strategy.png",
   },
   {
-    title: "Growth Activation Pods",
+    title: "Data-Driven Marketing",
     description:
-      "Embed hybrid teams that converge strategy, media, and product to ship inclusive experiences at scale.",
-    image:
-      "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80",
+      "Leverage customized data sets to connect authentically with audiences across age, gender,language and culture.",
+    image: "/data-driven-marketing.png",
   },
 ];
 
@@ -123,8 +122,7 @@ const insights = [
   },
   {
     title: "What Gen Alpha Expects from Brand Trust",
-    image:
-      "https://images.unsplash.com/photo-1542293787938-4d2226c2f52b?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   },
   {
     title: "Converting Cultural Curiosity into Commerce",
@@ -141,6 +139,7 @@ const insights = [
 export default function Home() {
   return (
     <div className="relative min-h-screen overflow-hidden bg-slate-950 text-slate-100">
+      <video autoPlay playsInline loop muted className="absolute w-full" src="EGI_720p.webm" />
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute left-1/2 top-[-200px] h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-cyan-500/20 blur-3xl" />
         <div className="absolute right-[-180px] top-1/3 h-[420px] w-[420px] rounded-full bg-purple-500/20 blur-3xl" />
@@ -150,13 +149,7 @@ export default function Home() {
       <header className="sticky top-0 z-30 border-b border-white/10 bg-slate-950/70 backdrop-blur-xl">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
           <div className="flex items-center gap-3">
-            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-cyan-400 via-blue-500 to-purple-500 shadow-lg shadow-cyan-500/40">
-              <span className="text-lg font-semibold text-slate-950">E</span>
-            </div>
-            <div>
-              <p className="text-lg font-semibold uppercase tracking-wide">envisify</p>
-              <p className="text-xs text-slate-300">Global Intelligence</p>
-            </div>
+            <img className="w-32" src="/logo-white.png" />
           </div>
           <nav className="hidden items-center gap-2 md:flex">
             {navLinks.map((label) => (
@@ -215,27 +208,27 @@ export default function Home() {
           </div>
           <div className="relative flex items-center justify-center">
             <div className="absolute inset-0 m-auto h-72 w-72 rounded-full bg-gradient-to-br from-cyan-400/20 to-purple-500/30 blur-3xl" />
-            <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 p-2 shadow-2xl shadow-blue-900/40">
+            <div className="relative overflow-hidden rounded-[2rem] border-2 border-white/20 bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 p-2 shadow-2xl shadow-blue-900/40">
               <div className="relative h-[360px] w-[280px] overflow-hidden rounded-[1.7rem]">
                 <Image
-                  src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80"
+                  src="/EGI_Branded_HeadGridImages.png"
                   alt="Audience intelligence dashboard"
                   fill
                   className="object-cover"
                   priority
                 />
               </div>
-              <div className="absolute bottom-4 left-1/2 flex w-[85%] -translate-x-1/2 items-center justify-between rounded-3xl border border-white/10 bg-white/10 px-4 py-2 text-xs text-slate-100 backdrop-blur">
-                <span>Realtime identity clusters updating…</span>
-                <div className="h-2 w-2 animate-pulse rounded-full bg-cyan-300" />
-              </div>
+              {/* <div className="absolute bottom-4 left-1/2 flex w-[85%] -translate-x-1/2 items-center justify-between rounded-3xl border border-white/10 bg-white/10 px-4 py-2 text-xs text-slate-100 backdrop-blur"> */}
+              {/*   <span>Realtime identity clusters updating…</span> */}
+              {/*   <div className="h-2 w-2 animate-pulse rounded-full bg-cyan-300" /> */}
+              {/* </div> */}
             </div>
           </div>
         </section>
 
         <section className="grid gap-6 md:grid-cols-3">
           {metrics.map(({ value, label, gradient }) => (
-            <div key={label} className={`rounded-3xl bg-gradient-to-br ${gradient} p-[1px]`}> 
+            <div key={label} className={`rounded-3xl bg-gradient-to-br ${gradient} p-[1px]`}>
               <div className="h-full rounded-[calc(theme(borderRadius.3xl)-1px)] bg-slate-950/80 px-6 py-8">
                 <p className="text-3xl font-semibold text-white sm:text-4xl">{value}</p>
                 <p className="mt-3 text-sm text-slate-300">{label}</p>
@@ -295,7 +288,7 @@ export default function Home() {
               key={title}
               className="group flex gap-4 rounded-3xl border border-white/10 bg-white/5 p-6 transition hover:border-white/20 hover:bg-white/10"
             >
-              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-500 via-indigo-500 to-purple-500 text-slate-100 shadow-lg shadow-blue-500/30">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-500 via-indigo-500 to-purple-500 text-slate-100 shadow-lg shadow-blue-500/30">
                 <Icon className="h-6 w-6" />
               </div>
               <div className="space-y-2">
@@ -312,11 +305,10 @@ export default function Home() {
               Precision + Empathy
             </p>
             <h2 className="text-3xl font-semibold text-white sm:text-4xl">
-              Make sense of human complexity with a single intelligence canvas.
+              Measurable Growth with AI-powered Cultural Intelligence
             </h2>
             <p className="text-sm text-slate-300">
-              Connect data trails with context, align distributed teams, and forecast the cultural horizon.
-              Envisify turns fragmented insight into a shared operating picture.
+              Get a naunced view of your audience dynamics. Our Saas platform helps you uncover trends, sentiments and opportunities across cultures. Make data-driven decisions with confidence.
             </p>
             <ul className="space-y-4 text-sm text-slate-200">
               <li className="flex items-start gap-3">
@@ -333,15 +325,15 @@ export default function Home() {
               </li>
             </ul>
             <button className="rounded-full bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-cyan-500/30 transition hover:from-cyan-300 hover:via-blue-400 hover:to-purple-400">
-              Explore measurement framework
+              Explore Dashboard
             </button>
           </div>
           <div className="relative flex items-center justify-center">
             <div className="absolute inset-0 m-auto h-72 w-72 rounded-full bg-purple-500/20 blur-3xl" />
             <div className="relative flex w-full max-w-sm flex-col gap-4 overflow-hidden rounded-3xl border border-white/10 bg-slate-950/70 p-6">
-              <p className="text-sm text-slate-200">Live Cultural Scoreboard</p>
+              <p className="text-sm text-slate-200">Live Cultural Dashboard</p>
               <Image
-                src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=900&q=80"
+                src="/cultural-insights-platform-dashboard.png"
                 alt="Analytics dashboard"
                 width={600}
                 height={400}
@@ -382,7 +374,7 @@ export default function Home() {
                 key={title}
                 className="group flex gap-4 rounded-3xl border border-white/10 bg-white/5 p-6 transition hover:border-white/20 hover:bg-white/10"
               >
-                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-cyan-400 via-blue-500 to-purple-500 text-slate-950 shadow-lg shadow-cyan-500/30">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-cyan-400 via-blue-500 to-purple-500 text-white shadow-lg shadow-cyan-500/30">
                   <Icon className="h-6 w-6" />
                 </div>
                 <div className="space-y-2">
@@ -442,7 +434,7 @@ export default function Home() {
       <section className="relative overflow-hidden border-y border-white/10 bg-white/5 py-20">
         <div className="absolute inset-0">
           <Image
-            src="https://images.unsplash.com/photo-1515169067865-5387ec356754?auto=format&fit=crop&w=1600&q=80"
+            src="/iStock-1493434989.jpg"
             alt="Cultural mosaic"
             fill
             className="object-cover opacity-20"
@@ -470,12 +462,12 @@ export default function Home() {
       <footer className="border-t border-white/10 bg-slate-950/90">
         <div className="mx-auto grid max-w-6xl gap-12 px-6 py-16 md:grid-cols-4">
           <div className="space-y-4">
-            <p className="text-lg font-semibold uppercase tracking-wide text-white">envisify</p>
+            <img className="w-32" src="/logo-white.png" />
             <p className="text-sm text-slate-400">
               AI-powered cultural intelligence for teams designing inclusive, high-performing businesses.
             </p>
           </div>
-          <div className="space-y-3 text-sm text-slate-300">
+          <div className="space-x-3 space-y-3 text-sm text-slate-300">
             <p className="font-semibold text-white">Solutions</p>
             <a href="#" className="hover:text-white">
               Cultural Intelligence Platform
@@ -487,7 +479,7 @@ export default function Home() {
               Activation Pods
             </a>
           </div>
-          <div className="space-y-3 text-sm text-slate-300">
+          <div className="space-y-3 space-x-3 text-sm text-slate-300">
             <p className="font-semibold text-white">Company</p>
             <a href="#" className="hover:text-white">
               About
@@ -499,10 +491,10 @@ export default function Home() {
               Press
             </a>
           </div>
-          <div className="space-y-3 text-sm text-slate-300">
+          <div className="space-y-3 space-x-3 text-sm text-slate-300">
             <p className="font-semibold text-white">Stay in the loop</p>
             <p>Monthly insights on culture, performance, and inclusive innovation.</p>
-            <form className="flex gap-2">
+            <form className="mt-8 flex gap-2">
               <input
                 type="email"
                 placeholder="Your email"
@@ -510,7 +502,7 @@ export default function Home() {
               />
               <button
                 type="submit"
-                className="rounded-full bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 px-4 py-2 text-sm font-semibold text-white shadow-cyan-500/20 transition hover:from-cyan-300 hover:via-blue-400 hover:to-purple-400"
+                className="rounded-full bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 px-8 py-2 text-sm font-semibold text-white shadow-cyan-500/20 transition hover:from-cyan-300 hover:via-blue-400 hover:to-purple-400"
               >
                 Join
               </button>

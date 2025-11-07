@@ -10,6 +10,7 @@ import {
   Sparkles,
   Users,
 } from "lucide-react";
+import Link from "next/link";
 
 const navLinks = [
   "Solutions",
@@ -149,13 +150,15 @@ export default function Home() {
       <header className="sticky top-0 z-30 border-b border-white/10 bg-slate-950/70 backdrop-blur-xl">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
           <div className="flex items-center gap-3">
-            <img className="w-32" src="/logo-white.png" />
+            <Link href="/">
+              <img className="w-32" src="/logo-white.png" />
+            </Link>
           </div>
           <nav className="hidden items-center gap-2 md:flex">
             {navLinks.map((label) => (
               <a
                 key={label}
-                href="#"
+                href={label.toLowerCase()}
                 className="rounded-full px-4 py-2 text-sm text-slate-200 transition hover:bg-white/10 hover:text-white"
               >
                 {label}

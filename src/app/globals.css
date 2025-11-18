@@ -24,3 +24,37 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+#root > div.fixed.top-0.w-full.h-full{
+  color:black;
+  z-index:1000;
+}
+
+#root > div.fixed.top-0.w-full.h-full > div{
+  transform:none
+}
+
+/* #root > div > div { */
+/*   background:"#1c1b37" */
+/* } */
+
+#root > div > div > div.z-10.bg-white.border-t-2.border-gray-100.absolute.bottom-0.left-0.right-0.shadow-lg.h-20.flex.items-center.justify-between.px-16 > div:nth-child(1){
+  color:#a9afb9
+}
+
+.please-work#root > div > div {
+  border-color:rgba(255,255,255,0.5);
+  background-color:#1c1b37
+}
+
+#root > div > div > div.flex-col.overflow-scroll.items-start.relative.text-white.px-4.flex.justify-between {
+  overflow-x:hidden
+}
+
+#root > div.fixed.top-0.w-full.h-full > div > div:nth-child(1){
+  background:white
+}
+
+#root > div.fixed.top-0.w-full.h-full > div > div.text-sm.font-semibold.text-gray-500.flex.p-3.py-1.items-center.justify-between.h-12.border-b-2.border-gray-200 {
+  background:white
+}

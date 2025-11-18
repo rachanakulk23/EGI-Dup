@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## Envisify Frontend
 
-## Getting Started
+AI-driven marketing site built with Next.js 15 + App Router. Phase 1 delivered authentication views, Phase 2 ships the hybrid light/dark dashboard. Marketing pages (home, about, contact, education, insights) and global assets now pull structured content from Sanity so the team can evolve copy, imagery, and navigation without redeploying code.
 
-First, run the development server:
+### Getting Started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit http://localhost:3000. Authentication + dashboard are hard-coded; all other pages hydrate from Sanity with local fallbacks while you configure the CMS.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Sanity CMS
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Create a Sanity project and note the project ID + dataset (e.g., `production`).
+2. Copy `.env.example` to `.env.local` (create the file if it does not exist) and set:
 
-## Learn More
+```
+NEXT_PUBLIC_SANITY_PROJECT_ID=xxxx
+NEXT_PUBLIC_SANITY_DATASET=production
+SANITY_API_VERSION=2024-05-09
+SANITY_WRITE_TOKEN=skXXXXXXXX
+```
 
-To learn more about Next.js, take a look at the following resources:
+3. Boot the studio locally:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npx sanity dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The schema lives in `sanity/schemas/marketingContent.ts`. Publish a single “Marketing Content” document to manage:
 
-## Deploy on Vercel
+- Site-wide nav, CTAs, logo, and footer links.
+- Home hero, metrics, services, highlights, differentiators, featured insights.
+- About/Contact/Education/Insights hero copy + detailed sections.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+If the env vars are missing or a field is empty, the UI gracefully falls back to the static content in `src/data/marketingContent.ts`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Seeding Sanity With Starter Content
+
+Once your dataset exists and `.env.local` is configured (including a write-enabled token with `Editor` rights), run:
+
+```bash
+npm run seed:sanity
+```
+
+The script uploads the site’s current marketing copy plus the bundled imagery to the `marketingContent` document so editors can start from the existing website experience.
+
+### Notable Scripts
+
+- `npm run dev` – Next.js dev server.
+- `npm run lint` – ESLint (must pass before merging).
+
+### Project Structure
+
+- `src/app/**` – App Router routes (marketing pages, dashboard, auth).
+- `/blog` + `/blog/[slug]` – CMS-powered blog index and detail views rendered with Portable Text.
+- `src/components/**` – Shared UI (auth shell, marketing header/footer, forms).
+- `src/lib/cms.ts` – Sanity fetcher + mapping helpers.
+- `src/lib/blog.ts` – Blog post helpers (`getBlogPosts`, `getBlogPostBySlug`).
+- `src/data/marketingContent.ts` – Default marketing content used as fallback or seed data.
+- `sanity/**` – Studio config + schema definitions (`/studio` when running `npx sanity dev`).
+
+### Adding Content Blocks
+
+1. Extend the schema in `sanity/schemas/marketingContent.ts`.
+2. Update `src/types/cms.ts` and the `fallbackContent` object to keep type safety + offline preview.
+3. Map the new fields inside `src/lib/cms.ts`.
+4. Use the hydrated data inside the relevant page or component.

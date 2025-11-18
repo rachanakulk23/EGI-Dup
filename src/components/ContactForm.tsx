@@ -31,8 +31,10 @@ export default function ContactSection({
   function handleChange(
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
   ) {
-    const { name, value, type, checked } = e.target as any;
-    setValues((v) => ({ ...v, [name]: type === "checkbox" ? checked : value }));
+    const target = e.target as HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement;
+    const { name, value, type } = target;
+    const nextValue = type === "checkbox" && target instanceof HTMLInputElement ? target.checked : value;
+    setValues((v) => ({ ...v, [name]: nextValue }));
   }
 
   function handleSubmit(e: React.FormEvent) {

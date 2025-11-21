@@ -23,25 +23,42 @@ const navItems = [
   {
     label: "Home",
     icon: Compass,
-    children: ["Engagement trends"],
+    href: "/dashboard",
+    children: [{ label: "Engagement trends", href: "/dashboard#content-performance" },
+    { label: "AI Insights", href: "/dashboard#ai-insights" }
+    ],
   },
-
+  // {
+  //   label: "Content Performance",
   //   icon: BarChart3,
-  //   children: ["All posts analyzed", "AI insights"],
+  //   href: "/dashboard",
+  //   children: [
+  //     { label: "All posts analyzed", href: "/dashboard" },
+  //     { label: "AI insights", href: "/dashboard" },
+  //   ],
   // },
   // {
   //   label: "Trends & Strategy",
   //   icon: Megaphone,
-  //   children: ["Hashtag clusters", "Content themes"],
+  //   href: "/dashboard",
+  //   children: [
+  //     { label: "Hashtag clusters", href: "/dashboard" },
+  //     { label: "Content themes", href: "/dashboard" },
+  //   ],
   // },
   {
     label: "Reports",
     icon: FileChartColumn,
+    href: "/dashboard",
   },
   {
     label: "Settings",
     icon: Settings,
-    children: ["Billing", "Profile settings"],
+    href: "/dashboard/settings",
+    children: [
+      { label: "Billing", href: "/dashboard/billing" },
+      { label: "Profile settings", href: "/dashboard/settings" },
+    ],
   },
 ];
 
@@ -139,14 +156,21 @@ export default function DashboardPage() {
           <div className="mt-8 space-y-6 text-sm">
             {navItems.map((item) => (
               <div key={item.label}>
-                <div className="flex items-center gap-3 rounded-2xl px-3 py-2 text-slate-600 transition hover:bg-slate-900/5">
+                <Link
+                  href={item.href}
+                  className="flex items-center gap-3 rounded-2xl px-3 py-2 text-slate-600 transition hover:bg-slate-900/5"
+                >
                   <item.icon className="h-4 w-4 text-cyan-500" />
                   <span className="font-semibold text-slate-800">{item.label}</span>
-                </div>
+                </Link>
                 {item.children && (
                   <ul className="mt-2 space-y-1 pl-8 text-xs uppercase tracking-[0.1em] text-slate-400">
                     {item.children.map((child) => (
-                      <li key={child}>{child}</li>
+                      <li key={child.label}>
+                        <Link href={child.href} className="hover:text-slate-900">
+                          {child.label}
+                        </Link>
+                      </li>
                     ))}
                   </ul>
                 )}
@@ -279,7 +303,7 @@ export default function DashboardPage() {
             </div>
           </section>
 
-          <section className="mt-12 grid gap-6 lg:grid-cols-2">
+          <section id="content-performance" className="mt-12 grid gap-6 lg:grid-cols-2">
             <div className="rounded-3xl border border-white/80 bg-white/90 p-6 shadow-lg shadow-slate-200/60">
               <div className="flex items-center justify-between">
                 <div>
@@ -303,7 +327,7 @@ export default function DashboardPage() {
               </div>
             </div>
 
-            <div className="rounded-3xl border border-white/80 bg-white/90 p-6 shadow-lg shadow-slate-200/60">
+            <div id="ai-insights" className="rounded-3xl border border-white/80 bg-white/90 p-6 shadow-lg shadow-slate-200/60">
               <div className="flex items-center justify-between">
                 <div>
                   <p className="text-xs uppercase tracking-[0.2em] text-cyan-500">AI insights</p>
@@ -365,53 +389,53 @@ export default function DashboardPage() {
           </section>
 
           <section className="mt-12 grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
-            <div className="rounded-3xl border border-white/80 bg-white/90 p-6 shadow-lg shadow-slate-200/60">
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-xs uppercase tracking-[0.2em] text-cyan-500">Reports</p>
-                  <h2 className="mt-1 text-xl font-semibold text-slate-900">In flight</h2>
-                </div>
-                <BarChart3 className="h-5 w-5 text-slate-400" />
-              </div>
-              <div className="mt-6 space-y-4 text-sm text-slate-500">
-                {upcomingReports.map((report) => (
-                  <div key={report.title} className="rounded-2xl border border-white/80 bg-white/90 p-4">
-                    <p className="text-slate-900">{report.title}</p>
-                    <p className="text-xs uppercase tracking-[0.2em] text-slate-400">Due {report.due}</p>
-                    <p className="text-slate-500">Owner: {report.owner}</p>
-                  </div>
-                ))}
-              </div>
-              <button className="mt-6 w-full rounded-2xl border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700 transition hover:border-slate-400">
-                Share latest report
-              </button>
-            </div>
+            {/* <div className="rounded-3xl border border-white/80 bg-white/90 p-6 shadow-lg shadow-slate-200/60"> */}
+            {/*   <div className="flex items-center justify-between"> */}
+            {/*     <div> */}
+            {/*       <p className="text-xs uppercase tracking-[0.2em] text-cyan-500">Reports</p> */}
+            {/*       <h2 className="mt-1 text-xl font-semibold text-slate-900">In flight</h2> */}
+            {/*     </div> */}
+            {/*     <BarChart3 className="h-5 w-5 text-slate-400" /> */}
+            {/*   </div> */}
+            {/*   <div className="mt-6 space-y-4 text-sm text-slate-500"> */}
+            {/*     {upcomingReports.map((report) => ( */}
+            {/*       <div key={report.title} className="rounded-2xl border border-white/80 bg-white/90 p-4"> */}
+            {/*         <p className="text-slate-900">{report.title}</p> */}
+            {/*         <p className="text-xs uppercase tracking-[0.2em] text-slate-400">Due {report.due}</p> */}
+            {/*         <p className="text-slate-500">Owner: {report.owner}</p> */}
+            {/*       </div> */}
+            {/*     ))} */}
+            {/*   </div> */}
+            {/*   <button className="mt-6 w-full rounded-2xl border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700 transition hover:border-slate-400"> */}
+            {/*     Share latest report */}
+            {/*   </button> */}
+            {/* </div> */}
 
-            <div className="rounded-3xl border border-slate-900/40 bg-slate-950 text-slate-200 p-6 shadow-2xl shadow-slate-900/40">
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-xs uppercase tracking-[0.2em] text-cyan-200">Settings</p>
-                  <h2 className="mt-1 text-xl font-semibold text-white">Billing & profile</h2>
-                </div>
-                <CreditCard className="h-5 w-5 text-cyan-300" />
-              </div>
-              <div className="mt-6 space-y-4 text-sm text-slate-300">
-                <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
-                  <p className="text-xs uppercase tracking-[0.2em] text-slate-500">Billing</p>
-                  <p className="text-white">Enterprise annual · Next invoice May 01</p>
-                  <button className="mt-3 rounded-xl border border-white/20 px-3 py-1 text-xs font-semibold text-white transition hover:border-white">
-                    Update payment method
-                  </button>
-                </div>
-                <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
-                  <p className="text-xs uppercase tracking-[0.2em] text-slate-500">Profile settings</p>
-                  <p className="text-white">Natasha Pongonis · Admin</p>
-                  <button className="mt-3 rounded-xl border border-white/20 px-3 py-1 text-xs font-semibold text-white transition hover:border-white">
-                    Manage access
-                  </button>
-                </div>
-              </div>
-            </div>
+            {/* <div className="rounded-3xl border border-slate-900/40 bg-slate-950 text-slate-200 p-6 shadow-2xl shadow-slate-900/40"> */}
+            {/*   <div className="flex items-center justify-between"> */}
+            {/*     <div> */}
+            {/*       <p className="text-xs uppercase tracking-[0.2em] text-cyan-200">Settings</p> */}
+            {/*       <h2 className="mt-1 text-xl font-semibold text-white">Billing & profile</h2> */}
+            {/*     </div> */}
+            {/*     <CreditCard className="h-5 w-5 text-cyan-300" /> */}
+            {/*   </div> */}
+            {/*   <div className="mt-6 space-y-4 text-sm text-slate-300"> */}
+            {/*     <div className="rounded-2xl border border-white/10 bg-white/5 p-4"> */}
+            {/*       <p className="text-xs uppercase tracking-[0.2em] text-slate-500">Billing</p> */}
+            {/*       <p className="text-white">Enterprise annual · Next invoice May 01</p> */}
+            {/*       <button className="mt-3 rounded-xl border border-white/20 px-3 py-1 text-xs font-semibold text-white transition hover:border-white"> */}
+            {/*         Update payment method */}
+            {/*       </button> */}
+            {/*     </div> */}
+            {/*     <div className="rounded-2xl border border-white/10 bg-white/5 p-4"> */}
+            {/*       <p className="text-xs uppercase tracking-[0.2em] text-slate-500">Profile settings</p> */}
+            {/*       <p className="text-white">Natasha Pongonis · Admin</p> */}
+            {/*       <button className="mt-3 rounded-xl border border-white/20 px-3 py-1 text-xs font-semibold text-white transition hover:border-white"> */}
+            {/*         Manage access */}
+            {/*       </button> */}
+            {/*     </div> */}
+            {/*   </div> */}
+            {/* </div> */}
           </section>
         </main>
       </div>

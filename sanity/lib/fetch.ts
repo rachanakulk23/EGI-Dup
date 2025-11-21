@@ -17,7 +17,6 @@ export async function sanityFetch<T>({
   }
 
   return sanityClient.fetch<T>(query, params, {
-    cache: 'no-store',
-    // next: { revalidate },
+    next: { revalidate },
   });
 }

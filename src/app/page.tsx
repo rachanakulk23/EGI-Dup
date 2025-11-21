@@ -67,13 +67,13 @@ export default async function Home() {
             <div className="grid gap-6 sm:grid-cols-1">
               <div className="relative overflow-hidden flex justify-center rounded-[2rem] border-2 border-white/20 bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 p-2 shadow-2xl shadow-blue-900/40">
                 <div className="relative h-[360px] w-[280px] flex justify-center overflow-hidden rounded-[1.7rem]">
-                  <img
-                    src="./EGI_Branded_HeadGridImages.png"
-                    alt="Audience intelligence dashboard" decoding="async" data-nimg="fill"
+                  <Image
+                    src="/EGI_Branded_HeadGridImages.png"
+                    alt="Audience intelligence dashboard"
+                    fill
                     className="mx-auto object-contain"
-                    style={{
-                      position: "absolute", height: "100%", width: "", left: 0, top: 0, right: 0, bottom: 0, color: "transparent"
-                    }}
+                    sizes="280px"
+                    priority
                   />
                 </div></div>
               {/* {home.metrics.map((metric) => ( */}

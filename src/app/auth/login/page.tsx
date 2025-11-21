@@ -1,4 +1,8 @@
+"use client";
+
 import Link from "next/link";
+import { useState } from "react";
+import { useRouter } from "next/navigation";
 import { ShieldCheck } from "lucide-react";
 import { AuthShell } from "@/components/AuthShell";
 
@@ -9,6 +13,21 @@ const highlights = [
 
 
 export default function LoginPage() {
+  const router = useRouter();
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [error, setError] = useState<string | null>(null);
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (email === "admin@envisifygi.com" && password === "@envisify9") {
+      setError(null);
+      router.push("/dashboard");
+      return;
+    }
+    setError("Invalid credentials. Please try logging in with the correct email and password");
+  };
+
   return (
     <AuthShell
       badge="Secure Client Access"
@@ -45,7 +64,7 @@ export default function LoginPage() {
           </span>
         </div>
 
-        <form className="space-y-4">
+        <form className="space-y-4" onSubmit={handleSubmit}>
           <div className="space-y-2">
             <label htmlFor="work-email" className="text-sm text-slate-300">
               Email
@@ -54,6 +73,8 @@ export default function LoginPage() {
               id="work-email"
               type="email"
               placeholder="you@brand.com"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
               className="w-full rounded-2xl border border-white/15 bg-slate-950/50 px-4 py-3 text-sm text-white placeholder:text-slate-500 focus:border-cyan-300 focus:outline-none"
             />
           </div>
@@ -68,6 +89,8 @@ export default function LoginPage() {
               id="password"
               type="password"
               placeholder="••••••••"
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
               className="w-full rounded-2xl border border-white/15 bg-slate-950/50 px-4 py-3 text-sm text-white placeholder:text-slate-500 focus:border-cyan-300 focus:outline-none"
             />
           </div>
@@ -85,6 +108,9 @@ export default function LoginPage() {
           >
             Access platform
           </button>
+          {error && (
+            <p className="text-sm font-semibold text-rose-300">{error}</p>
+          )}
         </form>
 
         {/* <div className="space-y-3 rounded-2xl border border-white/10 bg-white/5 p-4 text-sm text-slate-300"> */}

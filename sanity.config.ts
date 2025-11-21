@@ -11,10 +11,8 @@ const dataset =
 export default defineConfig({
   name: "envisify",
   title: "Envisify CMS",
-  // projectId: projectId ?? "",
-  // dataset: dataset ?? "",
-  projectId: "ufu17eg7",
-  dataset: "production",
+  projectId: 'ufu17eg7',
+  dataset: 'production',
   basePath: "/studio",
   plugins: [deskTool(), visionTool()],
   schema: {

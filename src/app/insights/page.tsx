@@ -6,6 +6,7 @@ import { MarketingHeader } from "@/components/MarketingHeader";
 import { MarketingFooter } from "@/components/MarketingFooter";
 import { getMarketingContent } from "@/lib/cms";
 import { getIconByKey } from "@/lib/iconMap";
+import { getBlogPosts } from "@/lib/blog";
 
 function Check() {
   return (
@@ -50,6 +51,7 @@ function ListSection({ title, items }: ListSectionProps) {
 
 export default async function Insights() {
   const content = await getMarketingContent();
+  const blogPosts = await getBlogPosts(4);
   const { site, shared, insights } = content;
 
   return (

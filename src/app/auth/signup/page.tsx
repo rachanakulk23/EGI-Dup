@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { CheckCircle2 } from "lucide-react";
 import { AuthShell } from "@/components/AuthShell";
 
 const highlights = [
@@ -7,11 +6,6 @@ const highlights = [
   { label: "Teams onboarded", value: "420+" },
 ];
 
-const valueProps = [
-  "Pull TikTok, Instagram, YouTube, and X insights into one adaptive workspace.",
-  "Layer AI briefings with human validation for confident decision making.",
-  "Invite collaborators with workspace roles that mirror your org chart.",
-];
 
 export default function SignupPage() {
   return (

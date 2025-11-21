@@ -64,16 +64,27 @@ export default async function Home() {
             </div>
           </div>
           <div className="rounded-[2rem] border border-white/10 bg-slate-950/50 p-6">
-            <div className="grid gap-6 sm:grid-cols-2">
-              {home.metrics.map((metric) => (
-                <div
-                  key={metric.label}
-                  className="rounded-2xl border border-white/5 bg-white/5 p-4 text-center text-white shadow-md shadow-slate-900/30"
-                >
-                  <p className="text-3xl font-semibold">{metric.value}</p>
-                  <p className="mt-2 text-xs uppercase tracking-[0.35em] text-slate-400">{metric.label}</p>
-                </div>
-              ))}
+            <div className="grid gap-6 sm:grid-cols-1">
+              <div className="relative overflow-hidden flex justify-center rounded-[2rem] border-2 border-white/20 bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 p-2 shadow-2xl shadow-blue-900/40">
+                <div className="relative h-[360px] w-[280px] flex justify-center overflow-hidden rounded-[1.7rem]">
+                  <img
+                    src="./EGI_Branded_HeadGridImages.png"
+                    alt="Audience intelligence dashboard" decoding="async" data-nimg="fill"
+                    className="mx-auto object-contain"
+                    style={{
+                      position: "absolute", height: "100%", width: "", left: 0, top: 0, right: 0, bottom: 0, color: "transparent"
+                    }}
+                  />
+                </div></div>
+              {/* {home.metrics.map((metric) => ( */}
+              {/*   <div */}
+              {/*     key={metric.label} */}
+              {/*     className="rounded-2xl border border-white/5 bg-white/5 p-4 text-center text-white shadow-md shadow-slate-900/30" */}
+              {/*   > */}
+              {/*     <p className="text-3xl font-semibold">{metric.value}</p> */}
+              {/*     <p className="mt-2 text-xs uppercase tracking-[0.35em] text-slate-400">{metric.label}</p> */}
+              {/*   </div> */}
+              {/* ))} */}
             </div>
             <div className="mt-6 space-y-4 text-sm text-slate-300">
               <div className="rounded-2xl border border-white/10 bg-white/5 p-4">

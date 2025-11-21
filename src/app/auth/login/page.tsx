@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ShieldCheck, Sparkles } from "lucide-react";
+import { ShieldCheck } from "lucide-react";
 import { AuthShell } from "@/components/AuthShell";
 
 const highlights = [
@@ -7,11 +7,6 @@ const highlights = [
   { label: "Markets localized", value: "180" },
 ];
 
-const assurances = [
-  "SSO and SCIM ready for enterprise rollouts.",
-  "Fine-grained workspace permissions for every stakeholder.",
-  "End-to-end encryption across ingestion, storage, and export.",
-];
 
 export default function LoginPage() {
   return (

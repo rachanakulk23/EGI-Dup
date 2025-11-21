@@ -1,0 +1,951 @@
+[
+  {
+    "fields": [
+      {
+        "options": {
+          "hotspot": true
+        },
+        "fields": [
+          {
+            "name": "alt",
+            "type": "string",
+            "title": "Alt text"
+          }
+        ],
+        "name": "logo",
+        "type": "image"
+      },
+      {
+        "of": [
+          {
+            "fields": [
+              {
+                "name": "label",
+                "type": "string"
+              },
+              {
+                "name": "href",
+                "type": "string"
+              }
+            ],
+            "type": "object"
+          }
+        ],
+        "name": "navLinks",
+        "type": "array",
+        "title": "Navigation Links"
+      },
+      {
+        "fields": [
+          {
+            "name": "label",
+            "type": "string"
+          },
+          {
+            "name": "href",
+            "type": "string",
+            "title": "URL"
+          }
+        ],
+        "name": "primaryCta",
+        "type": "object",
+        "title": "Primary CTA"
+      },
+      {
+        "fields": [
+          {
+            "name": "label",
+            "type": "string"
+          },
+          {
+            "name": "href",
+            "type": "string",
+            "title": "URL"
+          }
+        ],
+        "name": "secondaryCta",
+        "type": "object",
+        "title": "Secondary CTA"
+      },
+      {
+        "fields": [
+          {
+            "of": [
+              {
+                "type": "string"
+              }
+            ],
+            "name": "solutions",
+            "type": "array",
+            "title": "Solutions links"
+          },
+          {
+            "of": [
+              {
+                "type": "string"
+              }
+            ],
+            "name": "company",
+            "type": "array",
+            "title": "Company links"
+          },
+          {
+            "rows": 2,
+            "name": "newsletterText",
+            "type": "text",
+            "title": "Newsletter text"
+          }
+        ],
+        "name": "footer",
+        "type": "object",
+        "title": "Footer Content"
+      },
+      {
+        "of": [
+          {
+            "fields": [
+              {
+                "name": "title",
+                "type": "string"
+              },
+              {
+                "name": "description",
+                "type": "text"
+              },
+              {
+                "options": {
+                  "hotspot": true
+                },
+                "fields": [
+                  {
+                    "name": "alt",
+                    "type": "string",
+                    "title": "Alt text"
+                  }
+                ],
+                "name": "image",
+                "type": "image"
+              }
+            ],
+            "type": "object"
+          }
+        ],
+        "name": "services",
+        "type": "array",
+        "title": "Service cards"
+      },
+      {
+        "of": [
+          {
+            "fields": [
+              {
+                "name": "title",
+                "type": "string"
+              },
+              {
+                "name": "description",
+                "type": "text"
+              },
+              {
+                "options": {
+                  "list": [
+                    "radar",
+                    "chartLine",
+                    "users",
+                    "messagesSquare",
+                    "sparkles",
+                    "layers",
+                    "barChart3",
+                    "brainCircuit",
+                    "activity",
+                    "pieChart",
+                    "trendingUp",
+                    "megaphone",
+                    "palette"
+                  ]
+                },
+                "name": "iconKey",
+                "type": "string",
+                "title": "Icon key"
+              }
+            ],
+            "type": "object"
+          }
+        ],
+        "name": "platformHighlights",
+        "type": "array",
+        "title": "Platform highlights"
+      },
+      {
+        "of": [
+          {
+            "fields": [
+              {
+                "name": "title",
+                "type": "string"
+              },
+              {
+                "name": "description",
+                "type": "text"
+              },
+              {
+                "options": {
+                  "list": [
+                    "radar",
+                    "chartLine",
+                    "users",
+                    "messagesSquare",
+                    "sparkles",
+                    "layers",
+                    "barChart3",
+                    "brainCircuit",
+                    "activity",
+                    "pieChart",
+                    "trendingUp",
+                    "megaphone",
+                    "palette"
+                  ]
+                },
+                "name": "iconKey",
+                "type": "string",
+                "title": "Icon key"
+              }
+            ],
+            "type": "object"
+          }
+        ],
+        "name": "differentiators",
+        "type": "array"
+      },
+      {
+        "of": [
+          {
+            "fields": [
+              {
+                "name": "title",
+                "type": "string"
+              },
+              {
+                "options": {
+                  "hotspot": true
+                },
+                "fields": [
+                  {
+                    "name": "alt",
+                    "type": "string",
+                    "title": "Alt text"
+                  }
+                ],
+                "name": "image",
+                "type": "image"
+              }
+            ],
+            "type": "object"
+          }
+        ],
+        "name": "insightCards",
+        "type": "array",
+        "title": "Insight cards"
+      },
+      {
+        "fields": [
+          {
+            "fields": [
+              {
+                "name": "badge",
+                "type": "string"
+              },
+              {
+                "name": "title",
+                "type": "string"
+              },
+              {
+                "name": "description",
+                "type": "text"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "label",
+                    "type": "string"
+                  },
+                  {
+                    "name": "href",
+                    "type": "string",
+                    "title": "URL"
+                  }
+                ],
+                "name": "primaryCta",
+                "type": "object",
+                "title": "Primary CTA"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "label",
+                    "type": "string"
+                  },
+                  {
+                    "name": "href",
+                    "type": "string",
+                    "title": "URL"
+                  }
+                ],
+                "name": "secondaryCta",
+                "type": "object",
+                "title": "Secondary CTA"
+              },
+              {
+                "name": "backgroundVideo",
+                "type": "string",
+                "title": "Background video (path or URL)"
+              }
+            ],
+            "name": "hero",
+            "type": "object"
+          },
+          {
+            "of": [
+              {
+                "fields": [
+                  {
+                    "name": "value",
+                    "type": "string"
+                  },
+                  {
+                    "name": "label",
+                    "type": "string"
+                  }
+                ],
+                "type": "object"
+              }
+            ],
+            "name": "metrics",
+            "type": "array",
+            "title": "Key metrics"
+          }
+        ],
+        "name": "home",
+        "type": "object",
+        "title": "Home Page"
+      },
+      {
+        "fields": [
+          {
+            "name": "heroTitle",
+            "type": "string",
+            "title": "Hero title"
+          },
+          {
+            "name": "heroVideo",
+            "type": "string",
+            "title": "Hero video (path or URL)"
+          },
+          {
+            "name": "overlayTitle",
+            "type": "string",
+            "title": "Overlay title"
+          },
+          {
+            "name": "teamSectionTitle",
+            "type": "string",
+            "title": "Team section title"
+          },
+          {
+            "of": [
+              {
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "string"
+                  },
+                  {
+                    "name": "title",
+                    "type": "string"
+                  },
+                  {
+                    "options": {
+                      "hotspot": true
+                    },
+                    "fields": [
+                      {
+                        "name": "alt",
+                        "type": "string",
+                        "title": "Alt text"
+                      }
+                    ],
+                    "name": "image",
+                    "type": "image"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "name": "label",
+                        "type": "string"
+                      },
+                      {
+                        "name": "href",
+                        "type": "string",
+                        "title": "URL"
+                      }
+                    ],
+                    "name": "cta",
+                    "type": "object",
+                    "title": "Profile link"
+                  }
+                ],
+                "type": "object"
+              }
+            ],
+            "name": "teamMembers",
+            "type": "array"
+          },
+          {
+            "name": "aboutTitle",
+            "type": "string",
+            "title": "About title"
+          },
+          {
+            "name": "aboutSubtitle",
+            "type": "text",
+            "title": "About subtitle"
+          },
+          {
+            "name": "aboutBody",
+            "type": "text",
+            "title": "About description"
+          },
+          {
+            "name": "highlightTitle",
+            "type": "string",
+            "title": "Highlight title"
+          },
+          {
+            "name": "highlightBody",
+            "type": "text",
+            "title": "Highlight body"
+          },
+          {
+            "options": {
+              "hotspot": true
+            },
+            "fields": [
+              {
+                "name": "alt",
+                "type": "string",
+                "title": "Alt text"
+              }
+            ],
+            "name": "highlightImage",
+            "type": "image",
+            "title": "Highlight image"
+          }
+        ],
+        "name": "about",
+        "type": "object",
+        "title": "About Page"
+      },
+      {
+        "fields": [
+          {
+            "name": "heroTitle",
+            "type": "string",
+            "title": "Hero title"
+          },
+          {
+            "name": "heroSubtitle",
+            "type": "text",
+            "title": "Hero subtitle"
+          },
+          {
+            "name": "heroVideo",
+            "type": "string",
+            "title": "Hero video (path or URL)"
+          }
+        ],
+        "name": "contact",
+        "type": "object",
+        "title": "Contact Page"
+      },
+      {
+        "fields": [
+          {
+            "name": "heroTitle",
+            "type": "string",
+            "title": "Hero title"
+          },
+          {
+            "name": "heroSubtitle",
+            "type": "text",
+            "title": "Hero subtitle"
+          },
+          {
+            "name": "heroVideo",
+            "type": "string",
+            "title": "Hero video (path or URL)"
+          },
+          {
+            "fields": [
+              {
+                "name": "title",
+                "type": "string"
+              },
+              {
+                "name": "description",
+                "type": "text"
+              },
+              {
+                "of": [
+                  {
+                    "type": "string"
+                  }
+                ],
+                "name": "items",
+                "type": "array"
+              }
+            ],
+            "name": "overview",
+            "type": "object"
+          },
+          {
+            "fields": [
+              {
+                "name": "title",
+                "type": "string"
+              },
+              {
+                "of": [
+                  {
+                    "type": "string"
+                  }
+                ],
+                "name": "items",
+                "type": "array"
+              }
+            ],
+            "name": "benefits",
+            "type": "object"
+          },
+          {
+            "fields": [
+              {
+                "name": "title",
+                "type": "string"
+              },
+              {
+                "of": [
+                  {
+                    "type": "string"
+                  }
+                ],
+                "name": "items",
+                "type": "array"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "label",
+                    "type": "string"
+                  },
+                  {
+                    "name": "href",
+                    "type": "string",
+                    "title": "URL"
+                  }
+                ],
+                "name": "cta",
+                "type": "object",
+                "title": "CTA"
+              }
+            ],
+            "name": "training",
+            "type": "object"
+          },
+          {
+            "fields": [
+              {
+                "name": "highlight",
+                "type": "string",
+                "title": "Highlight text"
+              },
+              {
+                "name": "body",
+                "type": "text",
+                "title": "Body text"
+              }
+            ],
+            "name": "callout",
+            "type": "object"
+          },
+          {
+            "of": [
+              {
+                "type": "string"
+              }
+            ],
+            "name": "rightBullets",
+            "type": "array"
+          }
+        ],
+        "name": "education",
+        "type": "object",
+        "title": "Education Page"
+      },
+      {
+        "fields": [
+          {
+            "name": "heroTitle",
+            "type": "string",
+            "title": "Hero title"
+          },
+          {
+            "name": "heroSubtitle",
+            "type": "text",
+            "title": "Hero subtitle"
+          },
+          {
+            "name": "heroVideo",
+            "type": "string",
+            "title": "Hero video (path or URL)"
+          },
+          {
+            "fields": [
+              {
+                "name": "title",
+                "type": "string"
+              },
+              {
+                "name": "description",
+                "type": "text"
+              },
+              {
+                "of": [
+                  {
+                    "type": "string"
+                  }
+                ],
+                "name": "items",
+                "type": "array"
+              },
+              {
+                "fields": [
+                  {
+                    "name": "label",
+                    "type": "string"
+                  },
+                  {
+                    "name": "href",
+                    "type": "string",
+                    "title": "URL"
+                  }
+                ],
+                "name": "cta",
+                "type": "object",
+                "title": "CTA"
+              }
+            ],
+            "name": "overview",
+            "type": "object"
+          },
+          {
+            "fields": [
+              {
+                "name": "title",
+                "type": "string"
+              },
+              {
+                "of": [
+                  {
+                    "type": "string"
+                  }
+                ],
+                "name": "items",
+                "type": "array"
+              }
+            ],
+            "name": "beforeCampaign",
+            "type": "object"
+          },
+          {
+            "fields": [
+              {
+                "name": "title",
+                "type": "string"
+              },
+              {
+                "of": [
+                  {
+                    "type": "string"
+                  }
+                ],
+                "name": "items",
+                "type": "array"
+              }
+            ],
+            "name": "duringCampaign",
+            "type": "object"
+          },
+          {
+            "fields": [
+              {
+                "name": "title",
+                "type": "string"
+              },
+              {
+                "of": [
+                  {
+                    "type": "string"
+                  }
+                ],
+                "name": "items",
+                "type": "array"
+              }
+            ],
+            "name": "afterCampaign",
+            "type": "object"
+          },
+          {
+            "of": [
+              {
+                "type": "string"
+              }
+            ],
+            "name": "rightBullets",
+            "type": "array"
+          },
+          {
+            "fields": [
+              {
+                "name": "label",
+                "type": "string"
+              },
+              {
+                "name": "href",
+                "type": "string",
+                "title": "URL"
+              }
+            ],
+            "name": "cta",
+            "type": "object",
+            "title": "Primary CTA"
+          }
+        ],
+        "name": "insights",
+        "type": "object",
+        "title": "Insights Page"
+      }
+    ],
+    "name": "marketingContent",
+    "type": "document"
+  },
+  {
+    "fields": [
+      {
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "title",
+        "type": "string"
+      },
+      {
+        "description": "Short label that appears on the card (e.g., Research, Playbooks).",
+        "name": "tag",
+        "type": "string"
+      },
+      {
+        "options": {
+          "source": "title",
+          "maxLength": 96
+        },
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "custom"
+              },
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "slug",
+        "type": "slug"
+      },
+      {
+        "rows": 3,
+        "name": "excerpt",
+        "type": "text"
+      },
+      {
+        "options": {
+          "hotspot": true
+        },
+        "fields": [
+          {
+            "name": "alt",
+            "type": "string",
+            "title": "Alt text"
+          }
+        ],
+        "name": "coverImage",
+        "type": "image"
+      },
+      {
+        "validation": [
+          {
+            "rules": [
+              {
+                "flag": "presence",
+                "constraint": "required"
+              }
+            ],
+            "level": "error"
+          }
+        ],
+        "name": "publishedAt",
+        "type": "datetime",
+        "title": "Published at"
+      },
+      {
+        "name": "readingTime",
+        "type": "string",
+        "title": "Reading time label"
+      },
+      {
+        "of": [
+          {
+            "marks": {
+              "annotations": [
+                {
+                  "i18nTitleKey": "inputs.portable-text.annotation.link",
+                  "options": {
+                    "modal": {
+                      "type": "popover"
+                    }
+                  },
+                  "fields": [
+                    {
+                      "validation": [
+                        {
+                          "rules": [
+                            {
+                              "flag": "uri",
+                              "constraint": {
+                                "options": {
+                                  "scheme": [
+                                    "/^http$/",
+                                    "/^https$/",
+                                    "/^tel$/",
+                                    "/^mailto$/"
+                                  ],
+                                  "allowRelative": true,
+                                  "relativeOnly": false,
+                                  "allowCredentials": false
+                                }
+                              }
+                            }
+                          ],
+                          "level": "error"
+                        }
+                      ],
+                      "description": "A valid web, email, phone, or relative link.",
+                      "name": "href",
+                      "type": "url",
+                      "title": "Link"
+                    }
+                  ],
+                  "name": "link",
+                  "type": "object"
+                }
+              ],
+              "decorators": [
+                {
+                  "value": "strong",
+                  "title": "Strong"
+                },
+                {
+                  "value": "em",
+                  "title": "Italic"
+                },
+                {
+                  "value": "code",
+                  "title": "Code"
+                },
+                {
+                  "value": "underline",
+                  "title": "Underline"
+                },
+                {
+                  "value": "strike-through",
+                  "title": "Strike"
+                }
+              ]
+            },
+            "lists": [
+              {
+                "value": "bullet",
+                "title": "Bulleted list"
+              },
+              {
+                "value": "number",
+                "title": "Numbered list"
+              }
+            ],
+            "styles": [
+              {
+                "value": "normal",
+                "title": "Normal"
+              },
+              {
+                "value": "h1",
+                "title": "Heading 1"
+              },
+              {
+                "value": "h2",
+                "title": "Heading 2"
+              },
+              {
+                "value": "h3",
+                "title": "Heading 3"
+              },
+              {
+                "value": "h4",
+                "title": "Heading 4"
+              },
+              {
+                "value": "h5",
+                "title": "Heading 5"
+              },
+              {
+                "value": "h6",
+                "title": "Heading 6"
+              },
+              {
+                "value": "blockquote",
+                "title": "Quote"
+              }
+            ],
+            "of": [],
+            "type": "block"
+          }
+        ],
+        "name": "content",
+        "type": "array",
+        "title": "Body"
+      }
+    ],
+    "name": "blogPost",
+    "type": "document"
+  }
+]

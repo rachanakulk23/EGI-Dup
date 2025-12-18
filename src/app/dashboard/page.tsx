@@ -49,7 +49,7 @@ const navItems = [
   {
     label: "Reports",
     icon: FileChartColumn,
-    href: "/dashboard",
+    href: "/dashboard/reports",
   },
   {
     label: "Settings",

@@ -35,10 +35,15 @@ export default async function About() {
 
       <main className="relative mx-auto flex w-full max-w-6xl flex-col gap-24 px-6 pb-24 pt-16">
         <section className="space-y-6 text-center">
-          <h2 className="text-blue-200 text-2xl font-bold">{about.teamSectionTitle}</h2>
+          <h2 className="text-blue-200 text-2xl font-bold">
+            {about.teamSectionTitle}
+          </h2>
           <div className="grid gap-10 sm:grid-cols-3">
             {about.teamMembers.map((member) => (
-              <div key={member.name} className="flex flex-col items-center text-slate-200">
+              <div
+                key={member.name}
+                className="flex flex-col items-center text-slate-200"
+              >
                 {member.image && (
                   <Image
                     src={member.image.url}
@@ -65,12 +70,18 @@ export default async function About() {
 
         <section className="flex flex-col gap-12 rounded-3xl border border-white/10 bg-white/5 p-10 text-slate-100 lg:flex-row">
           <div className="flex-1 space-y-4">
-            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-cyan-200">About Envisify</p>
-            <h2 className="text-3xl font-bold text-white">{about.aboutTitle}</h2>
+            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-cyan-200">
+              About Envisify
+            </p>
+            <h2 className="text-3xl font-bold text-white">
+              {about.aboutTitle}
+            </h2>
             <p className="text-slate-300">{about.aboutSubtitle}</p>
             <p className="text-slate-400">{about.aboutBody}</p>
             <div>
-              <p className="text-lg font-semibold text-white">{about.highlightTitle}</p>
+              <p className="text-lg font-semibold text-white">
+                {about.highlightTitle}
+              </p>
               <p className="mt-2 text-slate-300">{about.highlightBody}</p>
             </div>
           </div>

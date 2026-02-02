@@ -15,7 +15,14 @@ export default async function Home() {
   return (
     <div className="relative min-h-screen overflow-hidden bg-slate-950 text-slate-100">
       {home.hero.backgroundVideo && (
-        <video autoPlay playsInline loop muted className="absolute w-full" src={home.hero.backgroundVideo} />
+        <video
+          autoPlay
+          playsInline
+          loop
+          muted
+          className="absolute w-full"
+          src={home.hero.backgroundVideo}
+        />
       )}
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute left-1/2 top-[-200px] h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-cyan-500/20 blur-3xl" />
@@ -34,7 +41,9 @@ export default async function Home() {
             <h1 className="text-3xl font-semibold leading-tight text-white sm:text-5xl">
               {home.hero.title}
             </h1>
-            <p className="text-base text-slate-200 sm:text-lg">{home.hero.description}</p>
+            <p className="text-base text-slate-200 sm:text-lg">
+              {home.hero.description}
+            </p>
             <div className="flex flex-col gap-4 sm:flex-row">
               <Link
                 href={home.hero.primaryCta.href}
@@ -59,7 +68,7 @@ export default async function Home() {
               </div>
               <div className="flex items-center gap-2">
                 <BrainCircuit className="h-4 w-4 text-purple-300" />
-                <span>Explainable AI orchestration</span>
+                <span>10x faster insights</span>
               </div>
             </div>
           </div>
@@ -75,7 +84,8 @@ export default async function Home() {
                     sizes="280px"
                     priority
                   />
-                </div></div>
+                </div>
+              </div>
               {/* {home.metrics.map((metric) => ( */}
               {/*   <div */}
               {/*     key={metric.label} */}
@@ -88,12 +98,20 @@ export default async function Home() {
             </div>
             <div className="mt-6 space-y-4 text-sm text-slate-300">
               <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
-                <p className="text-xs uppercase tracking-[0.3em] text-purple-200">Realtime Signals</p>
-                <p className="text-white">Engagement surfaces refreshed every 3 minutes</p>
+                <p className="text-xs uppercase tracking-[0.3em] text-purple-200">
+                  Realtime Signals
+                </p>
+                <p className="text-white">
+                  Engagement surfaces refreshed every 3 minutes
+                </p>
               </div>
               <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
-                <p className="text-xs uppercase tracking-[0.3em] text-cyan-200">Security</p>
-                <p className="text-white">SOC 2 Type II controls & consent-forward scraping</p>
+                <p className="text-xs uppercase tracking-[0.3em] text-cyan-200">
+                  Security
+                </p>
+                <p className="text-white">
+                  SOC 2 Type II controls & consent-forward scraping
+                </p>
               </div>
             </div>
           </div>
@@ -109,8 +127,9 @@ export default async function Home() {
                 From cultural signals to business outcomes.
               </h2>
               <p className="text-sm text-slate-300">
-                Our modular platform fuses proprietary datasets, adaptive AI, and human interpretation to help teams
-                discover, decide, and deliver in one flow.
+                Our modular platform fuses proprietary datasets, adaptive AI,
+                and human interpretation to help teams discover, decide, and
+                deliver in one flow.
               </p>
             </div>
             <Link
@@ -142,8 +161,12 @@ export default async function Home() {
                     </div>
                   )}
                 </div>
-                <h3 className="text-lg font-semibold text-white">{service.title}</h3>
-                <p className="mt-3 text-sm text-slate-300">{service.description}</p>
+                <h3 className="text-lg font-semibold text-white">
+                  {service.title}
+                </h3>
+                <p className="mt-3 text-sm text-slate-300">
+                  {service.description}
+                </p>
                 <button className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-cyan-200 transition group-hover:text-white">
                   Discover more
                   <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
@@ -165,7 +188,9 @@ export default async function Home() {
                   {Icon && <Icon className="h-6 w-6" />}
                 </div>
                 <div className="space-y-2">
-                  <h3 className="text-lg font-semibold text-white">{item.title}</h3>
+                  <h3 className="text-lg font-semibold text-white">
+                    {item.title}
+                  </h3>
                   <p className="text-sm text-slate-300">{item.description}</p>
                 </div>
               </div>
@@ -182,21 +207,31 @@ export default async function Home() {
               Measurable Growth with AI-powered Cultural Intelligence
             </h2>
             <p className="text-sm text-slate-300">
-              Get a nuanced view of your audience dynamics. Our SaaS platform uncovers trends, sentiments, and
-              opportunities across cultures so you can make confident decisions.
+              Get a nuanced view of your audience dynamics. Our SaaS platform
+              uncovers trends, sentiments, and opportunities across cultures so
+              you can make confident decisions.
             </p>
             <ul className="space-y-4 text-sm text-slate-200">
               <li className="flex items-start gap-3">
                 <ArrowRight className="mt-1 h-4 w-4 text-amber-300" />
-                <span>Interactive dashboards translate signals into actionable blueprints.</span>
+                <span>
+                  Interactive dashboards translate signals into actionable
+                  blueprints.
+                </span>
               </li>
               <li className="flex items-start gap-3">
                 <ArrowRight className="mt-1 h-4 w-4 text-purple-300" />
-                <span>Explainability layers deconstruct model decisions for every stakeholder.</span>
+                <span>
+                  Explainability layers deconstruct model decisions for every
+                  stakeholder.
+                </span>
               </li>
               <li className="flex items-start gap-3">
                 <ArrowRight className="mt-1 h-4 w-4 text-cyan-300" />
-                <span>Activation pods keep programs accountable with real-time telemetry.</span>
+                <span>
+                  Activation pods keep programs accountable with real-time
+                  telemetry.
+                </span>
               </li>
             </ul>
             <Link
@@ -237,13 +272,16 @@ export default async function Home() {
 
         <section className="space-y-12">
           <div className="space-y-3 text-center">
-            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-cyan-200">Why Envisify</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-cyan-200">
+              Why Envisify
+            </p>
             <h2 className="text-3xl font-semibold text-white sm:text-4xl">
               Built for teams designing the future of belonging.
             </h2>
             <p className="mx-auto max-w-2xl text-sm text-slate-300">
-              Pair platform capability with human expertise. Every engagement includes cultural strategists, data
-              scientists, and activation partners.
+              Pair platform capability with human expertise. Every engagement
+              includes cultural strategists, data scientists, and activation
+              partners.
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2">
@@ -258,7 +296,9 @@ export default async function Home() {
                     {Icon && <Icon className="h-6 w-6" />}
                   </div>
                   <div className="space-y-2">
-                    <h3 className="text-lg font-semibold text-white">{item.title}</h3>
+                    <h3 className="text-lg font-semibold text-white">
+                      {item.title}
+                    </h3>
                     <p className="text-sm text-slate-300">{item.description}</p>
                   </div>
                 </div>
@@ -270,12 +310,15 @@ export default async function Home() {
         <section className="space-y-10">
           <div className="flex flex-col items-start gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div className="max-w-xl space-y-3">
-              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-purple-200">Insights</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-purple-200">
+                Insights
+              </p>
               <h2 className="text-3xl font-semibold text-white sm:text-4xl">
                 Our latest research uncovered.
               </h2>
               <p className="text-sm text-slate-300">
-                Stay ahead with fresh POVs on cultural influence, buying intentions, and brand belonging.
+                Stay ahead with fresh POVs on cultural influence, buying
+                intentions, and brand belonging.
               </p>
             </div>
             <Link
@@ -317,7 +360,9 @@ export default async function Home() {
                   <p className="text-sm font-semibold uppercase tracking-[0.3em] text-slate-500">
                     Insights
                   </p>
-                  <h3 className="text-2xl font-semibold text-white">{post.title}</h3>
+                  <h3 className="text-2xl font-semibold text-white">
+                    {post.title}
+                  </h3>
                   <p className="text-sm text-slate-300">{post.excerpt}</p>
                   <span className="inline-flex items-center gap-2 text-sm font-semibold text-cyan-200 transition group-hover:text-white">
                     Read insight

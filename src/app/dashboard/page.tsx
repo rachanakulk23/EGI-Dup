@@ -1,3 +1,4 @@
+"use client";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -21,16 +22,25 @@ export default function DashboardPage() {
           </div>
 
           <nav className="space-y-4 text-sm">
-            <NavItem icon={Compass} label="Dashboard" active />
-            <NavItem icon={MessageSquare} label="Messages" />
-            <NavItem icon={BarChart3} label="Ad Intelligence" />
-            <NavItem icon={MapPin} label="Field Ops" />
-            <NavItem icon={Users} label="Influencers" />
+            <NavItem
+              icon={Compass}
+              label="Dashboard"
+              href="/dashboard"
+              active
+            />
+            <NavItem icon={MessageSquare} label="Messages" href="/messages" />
+            <NavItem
+              icon={BarChart3}
+              label="Ad Intelligence"
+              href="/ad-intelligence"
+            />
+            <NavItem icon={MapPin} label="Field Ops" href="/field-ops" />
+            <NavItem icon={Users} label="Influencers" href="/influencers" />
           </nav>
 
           <div className="mt-auto pt-10 space-y-3 text-sm text-slate-500">
-            <NavItem icon={Settings} label="Settings" />
-            <NavItem icon={HelpCircle} label="Help" />
+            <NavItem icon={Settings} label="Settings" href="/settings" />
+            <NavItem icon={HelpCircle} label="Help" href="/help" />
           </div>
         </aside>
 
@@ -95,8 +105,11 @@ export default function DashboardPage() {
               </Card>
 
               {/* SENTIMENT */}
-              <Card title="Sentiment Over Time">
+              {/* <Card title="Sentiment Over Time">
                 <div className="h-24 rounded-lg bg-gradient-to-r from-slate-200 via-slate-300 to-slate-200 opacity-60" />
+              </Card> */}
+              <Card title="Sentiment Over Time">
+                <SentimentOverTimeChart />
               </Card>
 
               {/* TOP NARRATIVES */}
@@ -120,14 +133,17 @@ export default function DashboardPage() {
 function NavItem({
   icon: Icon,
   label,
+  href,
   active,
 }: {
   icon: any;
   label: string;
+  href: string;
   active?: boolean;
 }) {
   return (
-    <div
+    <Link
+      href={href}
       className={`flex items-center gap-3 rounded-xl px-3 py-2 transition ${
         active
           ? "bg-slate-200 text-slate-900 font-semibold"
@@ -136,7 +152,7 @@ function NavItem({
     >
       <Icon className="h-4 w-4" />
       {label}
-    </div>
+    </Link>
   );
 }
 
@@ -217,5 +233,25 @@ function Narrative({ index, label }: { index: number; label: string }) {
       </span>
       <span className="text-slate-400">↗</span>
     </li>
+  );
+}
+
+import { ResponsiveContainer, LineChart, Line } from "recharts";
+
+function SentimentOverTimeChart() {
+  // Generate 20 random points
+  const data = Array.from({ length: 20 }, (_, i) => ({
+    x: i,
+    y: Math.floor(Math.random() * 100),
+  }));
+
+  return (
+    <div className="h-40 w-full">
+      <ResponsiveContainer width="100%" height="100%">
+        <LineChart data={data}>
+          <Line type="monotone" dataKey="y" strokeWidth={2} dot={false} />
+        </LineChart>
+      </ResponsiveContainer>
+    </div>
   );
 }
